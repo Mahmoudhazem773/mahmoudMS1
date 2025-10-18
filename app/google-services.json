@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "131528659747",
+    "project_id": "mahmooud-b8ecc",
+    "storage_bucket": "mahmooud-b8ecc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:131528659747:android:1ce1b32c59e867749d3296",
+        "android_client_info": {
+          "package_name": "com.example.mahmooud"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDS8exlCEvtr1I2txxABTl0THJd6nzmDcM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

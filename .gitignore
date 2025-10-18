@@ -1,0 +1,29 @@
+# Gradle
+.gradle/
+build/
+*/build/
+
+# Local configuration
+local.properties
+.idea/
+*.iml
+
+# Log files
+*.log
+
+# Android Studio captures
+captures/
+
+# NDK
+.externalNativeBuild/
+.cxx/
+
+# Generated files
+*.apk
+*.aab
+*.dex
+*.class
+
+# Misc
+.DS_Store
+/out
